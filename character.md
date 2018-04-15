@@ -1,6 +1,6 @@
 <a name="character"></a>
 
-## character : <code>object</code>
+## character : <code>file</code>
 Character events
 
 **Kind**: global namespace  
