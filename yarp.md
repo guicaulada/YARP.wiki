@@ -8,7 +8,7 @@ Loads the gamemode on server-side.
 **Copyright**: Copyright (C) 2018  Sighmir  
 
 * [yarp](#yarp) : <code>object</code>
-    * [.Blip](#yarp.Blip) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Blip](#yarp.Blip) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Blip(id, position, [name], [sprite], [scale], [color], [alpha], [drawDistance], [fade], [rotation], [dimension])](#new_yarp.Blip_new)
         * _instance_
             * [.save()](#yarp.GMObject+save)
@@ -21,7 +21,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.Blip.load)
             * [.config(file)](#yarp.Blip.config)
-    * [.Character](#yarp.Character) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Character](#yarp.Character) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Character(id, socialClub, [age], [face], [lastLogin], [wallet], [bank], [health], [armour], [hunger], [thirst], [position], [heading], [groups], [weapons], [skills], [weight], [inventory], [customization], [decoration], [clothes], [enter], [leave])](#new_yarp.Character_new)
         * _instance_
             * [.player()](#yarp.Character+player) => <code>object</code>
@@ -69,7 +69,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.Character.load)
             * [.config(file)](#yarp.Character.config)
-    * [.Checkpoint](#yarp.Checkpoint) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Checkpoint](#yarp.Checkpoint) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Checkpoint(id, position, [type], [radius], [color], [direction], [dimension], [visible], [range], [enter], [leave], [permissions], [items])](#new_yarp.Checkpoint_new)
         * _instance_
             * [.save()](#yarp.GMObject+save)
@@ -82,7 +82,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.Checkpoint.load)
             * [.config(file)](#yarp.Checkpoint.config)
-    * [.Colshape](#yarp.Colshape) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Colshape](#yarp.Colshape) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Colshape(id, position, [type], [width], [height], [depth], [enter], [leave], [permissions], [items])](#new_yarp.Colshape_new)
         * _instance_
             * [.save()](#yarp.GMObject+save)
@@ -95,7 +95,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.Colshape.load)
             * [.config(file)](#yarp.Colshape.config)
-    * [.Command](#yarp.Command) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Command](#yarp.Command) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Command(id, call, [category], [hint], [position], [range], [permissions], [items])](#new_yarp.Command_new)
         * _instance_
             * [.save()](#yarp.GMObject+save)
@@ -108,7 +108,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.Command.load)
             * [.config(file)](#yarp.Command.config)
-    * [.Door](#yarp.Door) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Door](#yarp.Door) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Door(id, model, position, [range], [enter], [leave], [permissions], [items])](#new_yarp.Door_new)
         * _instance_
             * [.open()](#yarp.Door+open)
@@ -123,7 +123,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.Door.load)
             * [.config(file)](#yarp.Door.config)
-    * [.Event](#yarp.Event) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Event](#yarp.Event) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Event(id, call, [permissions], [items])](#new_yarp.Event_new)
         * _instance_
             * [.save()](#yarp.GMObject+save)
@@ -145,7 +145,7 @@ Loads the gamemode on server-side.
         * *[.enter()](#yarp.GMObject+enter)*
         * *[.leave()](#yarp.GMObject+leave)*
         * *[.makeGetterSetter()](#yarp.GMObject+makeGetterSetter)*
-    * [.Group](#yarp.Group) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Group](#yarp.Group) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Group(id, [type], [enter], [leave], [permissions], [items])](#new_yarp.Group_new)
         * _instance_
             * [.users()](#yarp.Group+users) => <code>object</code>
@@ -164,7 +164,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.Group.load)
             * [.config(file)](#yarp.Group.config)
-    * [.Hotkey](#yarp.Hotkey) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Hotkey](#yarp.Hotkey) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Hotkey(id, key, call, [category], [hint], [position], [range], [permissions], [items])](#new_yarp.Hotkey_new)
         * _instance_
             * [.bind(player, args)](#yarp.Hotkey+bind)
@@ -179,7 +179,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.Hotkey.load)
             * [.config(file)](#yarp.Hotkey.config)
-    * [.Item](#yarp.Item) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Item](#yarp.Item) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Item(id, name, [category], [weight], [spoil], [model], [options])](#new_yarp.Item_new)
         * _instance_
             * [.options()](#yarp.Item+options) => <code>object</code>
@@ -195,7 +195,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.Item.load)
             * [.config(file)](#yarp.Item.config)
-    * [.Label](#yarp.Label) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Label](#yarp.Label) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Label(id, position, [text], [range], [color], [drawDistance], [font], [los], [dimension], [visible], [enter], [leave], [permissions], [items])](#new_yarp.Label_new)
         * _instance_
             * [.save()](#yarp.GMObject+save)
@@ -208,7 +208,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.Label.load)
             * [.config(file)](#yarp.Label.config)
-    * [.Location](#yarp.Location) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Location](#yarp.Location) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Location(id, [inventory], [owner], [money], [price])](#new_yarp.Location_new)
         * _instance_
             * [.sale(categories)](#yarp.Location+sale)
@@ -222,7 +222,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.Location.load)
             * [.config(file)](#yarp.Location.config)
-    * [.Marker](#yarp.Marker) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Marker](#yarp.Marker) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Marker(id, position, [type], [radius], [color], [direction], [rotation], [dimension], [visible], [range], [enter], [leave], [permissions], [items])](#new_yarp.Marker_new)
         * _instance_
             * [.save()](#yarp.GMObject+save)
@@ -235,7 +235,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.Marker.load)
             * [.config(file)](#yarp.Marker.config)
-    * [.Npc](#yarp.Npc) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Npc](#yarp.Npc) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Npc(id, model, position, [heading], [drawDistance], [dimension], [call])](#new_yarp.Npc_new)
         * _instance_
             * [.save()](#yarp.GMObject+save)
@@ -261,7 +261,7 @@ Loads the gamemode on server-side.
         * [.forEach(call)](#yarp.Pool+forEach)
         * [.forEachInRange(position, range, call)](#yarp.Pool+forEachInRange)
         * [.forEachInDimension(dimension, call)](#yarp.Pool+forEachInDimension)
-    * [.Prop](#yarp.Prop) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Prop](#yarp.Prop) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Prop(id, model, position, [owner], [alpha], [rotation], [dimension], [visible], [range], [enter], [leave], [permissions], [items])](#new_yarp.Prop_new)
         * _instance_
             * [.save()](#yarp.GMObject+save)
@@ -274,7 +274,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.Prop.load)
             * [.config(file)](#yarp.Prop.config)
-    * [.Transaction](#yarp.Transaction) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Transaction](#yarp.Transaction) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Transaction(type, value, source, [target], [date])](#new_yarp.Transaction_new)
         * _instance_
             * [.save()](#yarp.GMObject+save)
@@ -286,7 +286,7 @@ Loads the gamemode on server-side.
             * [.makeGetterSetter()](#yarp.GMObject+makeGetterSetter)
         * _static_
             * [.load(object)](#yarp.Transaction.load)
-    * [.User](#yarp.User) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.User](#yarp.User) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new User(id, password, [lastLogin], [whitelisted], [banned], [groups], [enter], [leave])](#new_yarp.User_new)
         * _instance_
             * [.player()](#yarp.User+player) => <code>object</code>
@@ -312,7 +312,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.User.load)
             * [.config(file)](#yarp.User.config)
-    * [.Variable](#yarp.Variable) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Variable](#yarp.Variable) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Variable(id, value)](#new_yarp.Variable_new)
         * _instance_
             * [.save()](#yarp.GMObject+save)
@@ -325,7 +325,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.Variable.load)
             * [.config(file)](#yarp.Variable.config)
-    * [.Vehicle](#yarp.Vehicle) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Vehicle](#yarp.Vehicle) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Vehicle(id, model, position, [heading], [owner], [plate], [color], [alpha], [locked], [engine], [dimension], [visible], [permissions], [items], [enter], [leave])](#new_yarp.Vehicle_new)
         * _instance_
             * [.position(value)](#yarp.Vehicle+position)
@@ -340,7 +340,7 @@ Loads the gamemode on server-side.
         * _static_
             * [.load(object)](#yarp.Vehicle.load)
             * [.config(file)](#yarp.Vehicle.config)
-    * [.Weapon](#yarp.Weapon) ΓçÉ [<code>GMObject</code>](#yarp.GMObject)
+    * [.Weapon](#yarp.Weapon) <- [<code>GMObject</code>](#yarp.GMObject)
         * [new Weapon(id, name, [category], [weight], [ammo], [model], [bone], [position], [rotation], [visible])](#new_yarp.Weapon_new)
         * _instance_
             * [.save()](#yarp.GMObject+save)
