@@ -1,11 +1,11 @@
 <a name="vehicle"></a>
 
-## vehicle : <code>file</code>
+## vehicle : <code>object</code>
 Vehicle events
 
 **Kind**: global namespace  
 
-* [vehicle](#vehicle) : <code>file</code>
+* [vehicle](#vehicle) : <code>object</code>
     * ["playerStartEnterVehicle" (player, vehicle, seat)](#vehicle.event_playerStartEnterVehicle)
     * ["playerEnterVehicle" (player, vehicle, seat)](#vehicle.event_playerEnterVehicle)
     * ["playerStartExitVehicle" (player)](#vehicle.event_playerStartExitVehicle)
