@@ -6,7 +6,7 @@ Gamemode events
 **Kind**: global namespace  
 
 * [gamemode](#gamemode) : <code>event</code>
-    * [.tick()](#gamemode.tick)
+    * [tick()](#tick)
     * ["runServerCode" (player, code)](#gamemode.event_runServerCode)
     * ["playerBoundKeyPressed" (player, id)](#gamemode.event_playerBoundKeyPressed)
 
