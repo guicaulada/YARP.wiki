@@ -1,11 +1,11 @@
 <a name="gamemode"></a>
 
-## gamemode : <code>event</code>
+## gamemode : <code>file</code>
 Gamemode events
 
 **Kind**: global namespace  
 
-* [gamemode](#gamemode) : <code>event</code>
+* [gamemode](#gamemode) : <code>file</code>
     * [tick()](#tick)
     * ["runServerCode" (player, code)](#gamemode.event_runServerCode)
     * ["playerBoundKeyPressed" (player, id)](#gamemode.event_playerBoundKeyPressed)
