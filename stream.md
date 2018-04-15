@@ -1,11 +1,11 @@
 <a name="stream"></a>
 
-## stream : <code>object</code>
+## stream : <code>file</code>
 Stream events
 
 **Kind**: global namespace  
 
-* [stream](#stream) : <code>object</code>
+* [stream](#stream) : <code>file</code>
     * ["playerStreamIn" (player, forPlayer)](#stream.event_playerStreamIn)
     * ["playerStreamOut" (player, forPlayer)](#stream.event_playerStreamOut)
 
