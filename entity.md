@@ -1,11 +1,11 @@
 <a name="entity"></a>
 
-## entity : <code>object</code>
+## entity : <code>event</code>
 Entity events
 
 **Kind**: global namespace  
 
-* [entity](#entity) : <code>object</code>
+* [entity](#entity) : <code>event</code>
     * ["entityCreated" (entity)](#entity.event_entityCreated)
     * ["entityDestroyed" (entity)](#entity.event_entityDestroyed)
     * ["entityModelChange" (entity, oldModel)](#entity.event_entityModelChange)
