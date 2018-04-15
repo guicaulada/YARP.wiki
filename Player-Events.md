@@ -1,11 +1,11 @@
 <a name="player"></a>
 
-## player : <code>file</code>
+## player : <code>object</code>
 Player events
 
 **Kind**: global namespace  
 
-* [player](#player) : <code>file</code>
+* [player](#player) : <code>object</code>
     * ["playerChat" (player, message)](#player.event_playerChat)
     * ["playerCommand" (player, command)](#player.event_playerCommand)
     * ["playerDeath" (player)](#player.event_playerDeath)
