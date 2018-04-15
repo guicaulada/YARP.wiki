@@ -1,11 +1,11 @@
 <a name="item"></a>
 
-## item : <code>event</code>
+## item : <code>file</code>
 Item events
 
 **Kind**: global namespace  
 
-* [item](#item) : <code>event</code>
+* [item](#item) : <code>file</code>
     * ["restoreHunger" (player, value)](#item.event_restoreHunger)
     * ["restoreThirst" (player, value)](#item.event_restoreThirst)
 
