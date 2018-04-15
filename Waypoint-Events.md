@@ -1,11 +1,11 @@
 <a name="waypoint"></a>
 
-## waypoint : <code>file</code>
+## waypoint : <code>object</code>
 Waypoint events
 
 **Kind**: global namespace  
 
-* [waypoint](#waypoint) : <code>file</code>
+* [waypoint](#waypoint) : <code>object</code>
     * ["playerCreateWaypoint" (player, position)](#waypoint.event_playerCreateWaypoint)
     * ["playerReachWaypoint" (player)](#waypoint.event_playerReachWaypoint)
 
