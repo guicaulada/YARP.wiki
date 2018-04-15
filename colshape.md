@@ -1,11 +1,11 @@
 <a name="colshape"></a>
 
-## colshape : <code>event</code>
+## colshape : <code>file</code>
 Colshape events
 
 **Kind**: global namespace  
 
-* [colshape](#colshape) : <code>event</code>
+* [colshape](#colshape) : <code>file</code>
     * ["playerEnterColshape" (player, shape)](#colshape.event_playerEnterColshape)
     * ["playerExitColshape" (player, shape)](#colshape.event_playerExitColshape)
 
