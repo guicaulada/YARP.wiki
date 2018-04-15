@@ -1,6 +1,6 @@
 <a name="world"></a>
 
-## world : <code>object</code>
+## world : <code>file</code>
 World events and IPLs
 
 **Kind**: global namespace  
