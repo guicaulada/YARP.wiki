@@ -1,11 +1,11 @@
 <a name="menu"></a>
 
-## menu : <code>object</code>
+## menu : <code>file</code>
 Menu events
 
 **Kind**: global namespace  
 
-* [menu](#menu) : <code>object</code>
+* [menu](#menu) : <code>file</code>
     * ["callInventoryOption" (player, item_id, option)](#menu.event_callInventoryOption)
     * ["loadBankBalance" (player, item_id, option)](#menu.event_loadBankBalance)
     * ["unbindToggleChat" (player)](#menu.event_unbindToggleChat)
