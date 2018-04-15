@@ -10,9 +10,9 @@ Gamemode events
     * ["runServerCode" (player, code)](#gamemode.event_runServerCode)
     * ["playerBoundKeyPressed" (player, id)](#gamemode.event_playerBoundKeyPressed)
 
-<a name="gamemode.tick"></a>
+<a name="tick"></a>
 
-### gamemode.tick()
+### tick()
 Scans players and objects to act on proximity.
 
 **Kind**: static method of [<code>gamemode</code>](#gamemode)  
