@@ -1,11 +1,11 @@
 <a name="checkpoint"></a>
 
-## checkpoint : <code>object</code>
+## checkpoint : <code>event</code>
 Checkpoint events
 
 **Kind**: global namespace  
 
-* [checkpoint](#checkpoint) : <code>object</code>
+* [checkpoint](#checkpoint) : <code>event</code>
     * ["playerEnterCheckpoint" (player, checkpoint)](#checkpoint.event_playerEnterCheckpoint)
     * ["playerExitCheckpoint" (player, checkpoint)](#checkpoint.event_playerExitCheckpoint)
 
