@@ -1,11 +1,11 @@
 <a name="character"></a>
 
-## character : <code>event</code>
+## character : <code>file</code>
 Character events
 
 **Kind**: global namespace  
 
-* [character](#character) : <code>event</code>
+* [character](#character) : <code>file</code>
     * ["createCharacter" (player, id, age, model, faceJson)](#character.event_createCharacter)
     * ["changeCharacterModel" (player, model)](#character.event_changeCharacterModel)
     * ["setCharacterIntoCreator" (player)](#character.event_setCharacterIntoCreator)
