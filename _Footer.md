@@ -1,0 +1,1 @@
+Full documentation at https://github.com/Sighmir/YARP/blob/master/DOCUMENTATION.md
