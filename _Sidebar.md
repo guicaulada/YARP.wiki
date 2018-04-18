@@ -1,1 +1,1 @@
-##### **[JSDoc](https://sighmir.github.io/YARP/)**
+##### **[Documentation](https://sighmir.github.io/YARP/)**
