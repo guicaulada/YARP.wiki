@@ -1,1 +1,1 @@
-##### **[DOCUMENTATION.md](https://github.com/Sighmir/YARP/blob/master/DOCUMENTATION.md)**
+##### **[JSDoc](https://sighmir.github.io/YARP/)**
